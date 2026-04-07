@@ -13,5 +13,11 @@ Outside of academics, I'm into sports like cricket and football, and I also do a
 * ⌨️ Mastering touch typing.
 * 🧠 Setting up my digital "Second Brain" for university.
 
+
+### 📜 Certifications (In Progress)
+* **Google Cybersecurity Professional Certificate** (Expected completion: [August/2026])
+* Targeting **CompTIA Security+** by the end of Year 1.
+
+
 ### 📫 Let's Connect
 * **Email:** akhilsaiakhil645@gmail.com
