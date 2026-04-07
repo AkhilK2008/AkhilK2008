@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi there, I'm Akhil! 👋
 
-<!--
-**AkhilK2008/AkhilK2008** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🛡️ BCA Cybersecurity | Batch of 2028 | Mohan Babu University
 
-Here are some ideas to get you started:
+I studied Commerce in my Intermediate, but I've had an interest in Computer Applications ever since I was a kid. That's why I chose BCA in Cybersecurity—I really want to dive into network security and ethical hacking. 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Outside of academics, I'm into sports like cricket and football, and I also do a lot of online gaming. 🏏⚽🎮
+
+---
+
+### 🚀 What I'm Up To Currently
+* 🎓 Prepping for Semester 1 and the Math Bridge Course.
+* ⌨️ Mastering touch typing.
+* 🧠 Setting up my digital "Second Brain" for university.
+
+### 📫 Let's Connect
+* **Email:** akhilsaiakhil645@gmail.com
