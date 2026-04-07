@@ -10,8 +10,8 @@ Outside of academics, I'm into sports like cricket and football, and I also do a
 
 ### 🚀 What I'm Up To Currently
 * 🎓 Prepping for Semester 1 and the Math Bridge Course.
-* ⌨️ Mastering touch typing.
-* 🧠 Setting up my digital "Second Brain" for university.
+* ⌨️ Mastering typing skills. 
+* 🧠 Setting up my digital database for university.
 
 
 ### 📜 Certifications (In Progress)
